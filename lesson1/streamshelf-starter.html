@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta name="csrf-token" content="wVCvyiVYnQHqiVvKFjIVtbJ8BG2Z-Co4jzDSMqyMPS8">
+  <script src="/_app/csrf.js?v=7460ac71cc"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StreamShelf</title>
+  <!-- STEP 1: Add the Play CDN script here. -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+  <main>
+    <h1>StreamShelf</h1>
+    <p>Tonight’s picks</p>
+    <!-- STEP 2: Page colors and first movie card. -->
+    <!-- STEP 3: Put grid utilities on the section, not the cards. -->
+    <section aria-label="Movies" class="grid grid-cols-2 gap-6">
+      <article class=" relative aspect-2/3 overflow-hidden rounded-xl bg-linear-to-b
+        from-violet-600to-neutral-950">
+        <div class="p-4 text-2xlfont-black uppercase">NIGHT SIGNAL</div>
+        <div>
+          <p>Sci-fi · 2026</p>
+          <p>A message arrives from an empty moon.</p>
+        </div>
+      </article>
+       <article class=" relative aspect-2/3 overflow-hidden rounded-xl bg-linear-to-b
+        from-rose-600to-neutral-950">
+        <div class="p-4 text-2xlfont-black uppercase">NIGHT SIGNAL</div>
+        <div>
+          <p>Sci-fi · 2026</p>
+          <p>A message arrives from an empty moon.</p>
+        </div>
+      </article>
+       <article class=" relative aspect-2/3 overflow-hidden rounded-xl bg-linear-to-b
+        from-violet-600to-neutral-950">
+        <div class="p-4 text-2xlfont-black uppercase">NIGHT SIGNAL</div>
+        <div>
+          <p>Sci-fi · 2026</p>
+          <p>A message arrives from an empty moon.</p>
+        </div>
+      </article>
+       <article class=" relative aspect-2/3 overflow-hidden rounded-xl bg-linear-to-b
+        from-violet-600to-neutral-950">
+        <div class="p-4 text-2xlfont-black uppercase">NIGHT SIGNAL</div>
+        <div>
+          <p>Sci-fi · 2026</p>
+          <p>A message arrives from an empty moon.</p>
+        </div>
+      </article>
+   
+      <!-- SOLO: Add your own third movie here. -->
+    </section>
+  </main>
+  <style>
+    .btcs-tab {
+      position: fixed;
+      right: 12px;
+      bottom: 12px;
+      z-index: 2147483647;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin: 0;
+      font: 600 14px system-ui, -apple-system, Segoe UI, Roboto, sans-serif
+    }
+
+    .btcs-tab a,
+    .btcs-tab button {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 14px;
+      border: 1px solid #14171f;
+      border-radius: 999px;
+      background: #fff;
+      color: #14171f;
+      text-decoration: none;
+      cursor: pointer;
+      font: inherit;
+      box-shadow: 0 2px 8px rgb(0 0 0/.25)
+    }
+
+    .btcs-tab a:focus-visible,
+    .btcs-tab button:focus-visible {
+      outline: 3px solid #1a56db;
+      outline-offset: 2px
+    }
+
+    .btcs-tab form {
+      margin: 0
+    }
+
+    .btcs-tab.btcs-back {
+      right: auto;
+      left: 12px;
+      opacity: .6
+    }
+
+    .btcs-tab.btcs-back:hover,
+    .btcs-tab.btcs-back:focus-within {
+      opacity: 1
+    }
+
+    .btcs-tab.btcs-back a {
+      width: 44px;
+      justify-content: center;
+      padding: 0;
+      font-size: 20px
+    }
+
+    .btcs-tab.btcs-back .btcs-tip {
+      display: none;
+      padding: 8px 14px;
+      border: 1px solid #14171f;
+      border-radius: 999px;
+      background: #fff;
+      color: #14171f;
+      white-space: nowrap;
+      pointer-events: none;
+      box-shadow: 0 2px 8px rgb(0 0 0/.25)
+    }
+
+    .btcs-tab.btcs-back a:hover+.btcs-tip,
+    .btcs-tab.btcs-back a:focus-visible+.btcs-tip {
+      display: inline-block
+    }
+
+    @media print {
+      .btcs-tab {
+        display: none
+      }
+    }
+  </style>
+  <nav class="btcs-tab" aria-label="Class"><a href="/period-9/">&larr; P9-Intro to Programming (26-27)</a>
+    <form method="post" action="/logout"><input type="hidden" name="csrf_token"
+        value="wVCvyiVYnQHqiVvKFjIVtbJ8BG2Z-Co4jzDSMqyMPS8"><button type="submit">Sign out</button></form>
+  </nav>
+  <script src="/_app/signout.js?v=9d476a75a2" data-me="59" defer></script>
+</body>
+
+</html>
