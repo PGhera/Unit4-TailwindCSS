@@ -1,0 +1,79 @@
+.btcs-tab {
+    position: fixed;
+    right: 12px;
+    bottom: 12px;
+    z-index: 2147483647;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin: 0;
+    font: 600 14px system-ui, -apple-system, Segoe UI, Roboto, sans-serif
+}
+
+.btcs-tab a,
+.btcs-tab button {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 14px;
+    border: 1px solid #14171f;
+    border-radius: 999px;
+    background: #fff;
+    color: #14171f;
+    text-decoration: none;
+    cursor: pointer;
+    font: inherit;
+    box-shadow: 0 2px 8px rgb(0 0 0/.25)
+}
+
+.btcs-tab a:focus-visible,
+.btcs-tab button:focus-visible {
+    outline: 3px solid #1a56db;
+    outline-offset: 2px
+}
+
+.btcs-tab form {
+    margin: 0
+}
+
+.btcs-tab.btcs-back {
+    right: auto;
+    left: 12px;
+    opacity: .6
+}
+
+.btcs-tab.btcs-back:hover,
+.btcs-tab.btcs-back:focus-within {
+    opacity: 1
+}
+
+.btcs-tab.btcs-back a {
+    width: 44px;
+    justify-content: center;
+    padding: 0;
+    font-size: 20px
+}
+
+.btcs-tab.btcs-back .btcs-tip {
+    display: none;
+    padding: 8px 14px;
+    border: 1px solid #14171f;
+    border-radius: 999px;
+    background: #fff;
+    color: #14171f;
+    white-space: nowrap;
+    pointer-events: none;
+    box-shadow: 0 2px 8px rgb(0 0 0/.25)
+}
+
+.btcs-tab.btcs-back a:hover+.btcs-tip,
+.btcs-tab.btcs-back a:focus-visible+.btcs-tip {
+    display: inline-block
+}
+
+@media print {
+    .btcs-tab {
+        display: none
+    }
+}
+
